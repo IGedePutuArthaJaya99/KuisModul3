@@ -33,7 +33,7 @@
             button2 = new Button();
             button3 = new Button();
             button4 = new Button();
-            label2 = new Label();
+            labelOutput = new Label();
             SuspendLayout();
             // 
             // label1
@@ -54,6 +54,7 @@
             button1.TabIndex = 1;
             button1.Text = "A";
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // button2
             // 
@@ -83,22 +84,23 @@
             button4.TabIndex = 4;
             button4.Text = "D";
             button4.UseVisualStyleBackColor = true;
+            button4.Click += button4_Click;
             // 
-            // label2
+            // labelOutput
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(174, 386);
-            label2.Name = "label2";
-            label2.Size = new Size(66, 20);
-            label2.TabIndex = 5;
-            label2.Text = "Jawaban";
+            labelOutput.AutoSize = true;
+            labelOutput.Location = new Point(174, 386);
+            labelOutput.Name = "labelOutput";
+            labelOutput.Size = new Size(66, 20);
+            labelOutput.TabIndex = 5;
+            labelOutput.Text = "Jawaban";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(408, 450);
-            Controls.Add(label2);
+            Controls.Add(labelOutput);
             Controls.Add(button4);
             Controls.Add(button3);
             Controls.Add(button2);
@@ -117,6 +119,6 @@
         private Button button2;
         private Button button3;
         private Button button4;
-        private Label label2;
+        private Label labelOutput;
     }
 }

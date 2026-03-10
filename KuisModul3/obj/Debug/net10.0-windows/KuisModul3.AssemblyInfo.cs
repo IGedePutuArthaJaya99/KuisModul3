@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KuisModul3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81992549f645c024e5e548bd043e61b995bc63e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("KuisModul3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KuisModul3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

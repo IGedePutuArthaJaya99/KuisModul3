@@ -14,12 +14,22 @@ namespace KuisModul3
 
         private void button2_Click(object sender, EventArgs e)
         {
-
+            labelOutput.Text = "Jawaban salah";
         }
 
         private void button3_Click(object sender, EventArgs e)
         {
+            labelOutput.Text = "Jawaban salah";
+        }
 
+        private void button1_Click(object sender, EventArgs e)
+        {
+            labelOutput.Text = "Jawaban benar";
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            labelOutput.Text = "Jawaban salah";
         }
     }
 }
